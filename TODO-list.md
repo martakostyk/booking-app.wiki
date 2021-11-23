@@ -4,3 +4,4 @@
 4. Increase code coverage and enable jacoco settings
 5. Refactor build.gradle, extract versions
 6. Add readme
+7. fix violations and checkstyle and pmd vilations based failure
