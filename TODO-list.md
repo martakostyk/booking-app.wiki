@@ -3,3 +3,4 @@
 3. Fix repository beans
 4. Increase code coverage and enable jacoco settings
 5. Refactor build.gradle, extract versions
+6. Add readme
